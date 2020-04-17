@@ -1,1 +1,1 @@
-Welcome to the void10 wiki!
+Это основная страница описания проекта void10
