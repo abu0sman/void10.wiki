@@ -1,0 +1,13 @@
+Список файлов 
+1. component.php
+2. sheetboard.php
+3. sheetboard.js
+4. backend.php
+5. refresh.js
+
+6. add_item.php (+js inside)
+7. edit_item.php (+js inside)
+8. delete_item.php (+js inside)
+9. f1_item.php (+js inside)
+
+10. control_panel.php (+js inside) 
